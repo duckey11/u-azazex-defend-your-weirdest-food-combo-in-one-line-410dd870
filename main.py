@@ -9,8 +9,8 @@ import os
 
 ENTRY = (
     "Sambal on vanilla ice cream works because the cold cream lets the "
-    "chili burn just long enough to wake the vanilla up, then puts the "
-    "fire out before it hurts."
+    "chili burn just long enough to wake the vanilla up, then tucks the "
+    "fire back to bed."
 )
 
 
